@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conchada Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav>
+    <div class="nav-wrapper">
+      <div style="display:flex;align-items:center;gap:8px;">
+        <div class="logo"><img src="vsc_logo.png" alt="logo"></div>
+        <div class="logo-name">Christian Conchada</div>
+      </div>
+
+      <!-- desktop inline links -->
+      <ul class="navlink-wrapper">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="contact-button">Contact</a></li>
+      </ul>
+
+      <!-- hamburger toggle (mobile) -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <img class="bar" src="hamburger button.png" alt="hamburger icon">
+      </button>
+    </div>
+
+    <!-- mobile menu panel (same links + contact button) -->
+    <div class="nav-menu-mobile" aria-hidden="true">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact" class="contact-button">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>Hello, I'm Christian D. Conchada</h1>
+        <h3>Bachelor of Science in Information Technology | 2nd Year - 21024</h3>
+        <p class="description">
+          A sophomore student of Information Technology with a focus on creating dynamic and responsive websites.
+          My goal is to build user-friendly applications that enhance the online experience.
+        </p><br>
+        <a class="main-button" href="#Portfolio">View Portfolios</a>
+
+        <div class="social-link"><br>
+          <h3>Socials</h3>
+
+          <a href="https://www.facebook.com/christian.conchada.33" target="_blank">
+            <img class="socials" src="Facebook.png" alt="Facebook">
+          </a>
+
+          <a href="https://www.youtube.com/channel/UCfPMRqZJxRe10fScfxmOBOA" target="_blank">
+            <img class="socials" src="Youtube.png" alt="Youtube">
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="profile.jpg" alt="Profile Picture">
+      </div>
+    </div>
+
+
+    <!--SECTION-->
+    <section id="about">
+      <div class="about-container">
+        <div class="about-me">
+          <h3>ABOUT ME</h3>
+          <div class=about-text>
+            <p>
+              I am currently studying at Bestlink College of the Philippines in the course of Bachelor of Science in
+              Information Technology,
+              under Mr. Romel Cabiling as my IT Elective 1 instructor for website developing.
+            </p>
+            <p>
+              My current goals are to enhance my skills in web development and to create a portfolio that showcases my
+              abilities and projects.
+              I am passionate about learning new technologies and applying them to real-world scenarios.
+            </p>
+            <ul> The IT Majors I would choose:
+              <li>Web Development</li>
+              <li>Data Analyst</li>
+              <li>Cybersecurity</li>
+              <li>Software Engineering</li>
+            </ul><br>
+            <p>
+              It is obvious that it will take a lot of hard work and dedication to achieve my goals, but I am committed
+              to putting in the effort to succeed.
+            </p>
+            <p>
+              Still, I believe that with perseverance and the right mindset, I can overcome any challenges that come my
+              way.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!--SECTION-->
+
+    <!--SKILLS-->
+    <section id="skills">
+      <div class="skills">
+        <h3>MY SKILLS</h3>
+        <div class="skills-container">
+
+          <div class="card-skills">
+            <img class="image-skills" src="C++.png" alt="C++ Image">
+            <p>C++</p>
+          </div>
+
+          <div class="card-skills">
+            <img class="image-skills" src="HTML.png" alt="HTML Image">
+            <p>HTML</p>
+          </div>
+
+          <div class="card-skills">
+            <img class="image-skills" src="JavaScript.png" alt="JavaScript Image">
+            <p>JavaScript</p>
+          </div>
+
+          <div class="card-skills">
+            <img class="image-skills" src="Java.png" alt="Java Image">
+            <p>Java</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--PROJECTS-->
+    <section id="projects">
+      <div class="projects">
+        <h3>MY PROJECTS</h3>
+        <div class="projects-container">
+
+          <div class="card-projects">
+            <img class="image-projects" src="CPP LMS Project.png" alt="CPP LMS Project Image">
+            <p>CPP LMS</p>
+            <p>Code Proficiency Platform: Learning Management System | C++</p>
+          </div>
+
+          <div class="card-projects">
+            <img class="image-projects" src="CPP SIMS Project.png" alt="CPP SIMS Project Image">
+            <p>CPP SIMS</p>
+            <p>Code Proficiency Platform: Student Information Management System | C++</p>
+          </div>
+
+          <div class="card-projects">
+            <img class="image-projects" src="Portfolio Website Project.png" alt="Portfolio Website Project Image">
+            <p>Portfolio Website</p>
+            <p>A personal portfolio website to showcase skills, projects, etc. | HTML, CSS, JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--PROJECTS-->
+  </header>
+
+
+
+
+  <!--TESTIMONIAL-->
+  <section id="testimonials">
+    <h3 class="testimonial-title">TESTIMONIALS</h3>
+    <div class="testimonial-container">
+      <div class="testimonial-card">
+        <img src="Mikaela.jpg" alt="Mikaela Picture" class="testimonial-avatar">
+        <div class="testimonial-content">
+          <h3 class="testimonial-name">Mikaela Casarego</h3>
+          <p class="testimonial-role">Former IT Classmate</p>
+          <p class="testimonial-quote">“Christian is a very hardworking and talented developer with a good taste at
+            designing his program. His works are outstanding.”</p>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="Cristopher.jpg" alt="Cristopher Picture" class="testimonial-avatar">
+        <div class="testimonial-content">
+          <h3 class="testimonial-name">Cristopher Longa</h3>
+          <p class="testimonial-role">His IT Bestfriend</p>
+          <p class="testimonial-quote">“He always does his best and delivers high-quality work. He's also good at
+            brainstorming for ideas too!”</p>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="Maricar.png" alt="Maricar Picture" class="testimonial-avatar">
+        <div class="testimonial-content">
+          <h3 class="testimonial-name">Maricar Naval</h3>
+          <p class="testimonial-role">His IT Bestfriend</p>
+          <p class="testimonial-quote">“His work is always on point. I could never do it my own without anybody's help.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--TESTIMONIAL-->
+
+
+  <footer id="contact">
+    <div class="cta-footer-split">
+      <div class="cta-privacy">
+        <h2 class="privacy-title">Data Privacy Notice</h2>
+        <p class="privacy-text">
+          Your information is safe and confidential. We only use your data to respond to your inquiry and will never
+          share it with third parties. By submitting this form, you agree to our privacy policy and terms of service.
+        </p>
+      </div>
+      <div class="cta-form-side">
+        <h2 class="cta-title">Contact the Developer!</h2>
+        <form class="cta-form">
+          <div class="cta-field">
+            <label for="cta-name">Name</label>
+            <input type="text" id="cta-name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="cta-field">
+            <label for="cta-email">Email</label>
+            <input type="email" id="cta-email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="cta-field">
+            <label for="cta-message">Message</label>
+            <textarea id="cta-message" name="message" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="cta-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <p class="footer-glow">&copy; 2025 Christian Conchada | All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

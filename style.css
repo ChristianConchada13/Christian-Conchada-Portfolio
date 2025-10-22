@@ -1,0 +1,931 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+section {
+  scroll-margin-top: 150px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #2A7B9B;
+  background: linear-gradient(45deg, rgba(42, 123, 155, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(83, 237, 237, 1) 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav {
+  background-image: url('Background Image.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: 75%;
+  max-width: 1200px;
+  padding: 5px 10px;
+  border-radius: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: lightskyblue;
+  font-size: 18px;
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.navlink-wrapper {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navlink-wrapper a {
+  font-weight: bold;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  text-decoration: none;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-name {
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 10px;
+  color: lightsteelblue;
+  font-family: monospace;
+  font-style: oblique;
+}
+
+.contact-button {
+  background-color: #0057ff;
+  display: flex;
+  gap: left 10px;
+  color: white;
+  padding: 8px 16px;
+  margin-left: 0px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.contact-button:hover {
+  background-color: #003ea6;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.contact-button:active {
+  background-color: #002766;
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.10);
+}
+
+header {
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 50px;
+}
+
+.hero-text {
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+}
+
+.description {
+  font-weight: 200;
+  font-size: 20px;
+}
+
+.main-button {
+  background: #2A7B9B;
+  background: linear-gradient(225deg, rgba(42, 123, 155, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(83, 237, 237, 1) 100%);
+  color: white;
+  padding: 10px 20px;
+  border: #ffffff solid 2px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.socials {
+  width: 25px;
+  height: 25px;
+  margin: -5px 5px;
+}
+
+.hero-image img {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 20px;
+  border: 4px solid #63BCBF;
+}
+
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 100px;
+
+  color: ghostwhite;
+  text-shadow: 0 0 8px #0a7b83, 0 0 16px #63BCBF, 0 0 24px #2A7B9B;
+  background-color: rgba(0, 39, 102, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: cyan solid 2px;
+
+  border-radius: 25px;
+  padding: 20px 0px;
+}
+
+
+
+.about-me {
+  margin: 0px 10px;
+  border-radius: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.about-me h3 {
+  text-align: center;
+}
+
+.about-text {
+  margin: 10px 20px;
+}
+
+.skills {
+  margin-top: 100px;
+  text-align: center;
+  font-size: 40px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;           /* allow cards to wrap to next line */
+  gap: 24px;                 /* space between skill cards */
+  text-align: center;
+  justify-content: center;
+  align-items: flex-start;   /* keep card tops aligned */
+  width: 100%;
+  max-width: 1000px;         /* constrain on large screens */
+  margin: auto;
+  border-radius: 25px;
+  padding: 20px 0px;
+  color: black;
+  box-sizing: border-box;
+}
+
+.card-skills {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: rgba(0, 39, 102, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 15px;
+  width: 180px;
+  padding: 14px;
+  margin: 0;             /* avoid auto centering that breaks layout */
+  gap: 25px;
+  font-size: 25px;
+  color: aqua;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  flex: 0 1 180px;
+}
+
+.image-skills {
+  border-radius: 15px;
+  margin: 5px;
+  max-width: 400px;
+  max-height: 400px;
+}
+
+.card-skills:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px white;
+  transition: 0.3s;
+}
+
+
+.projects {
+  margin-top: 100px;
+  text-align: center;
+  font-size: 40px;
+}
+
+/* Modified projects container to be fluid, centered and wrap reliably when zooming */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: center;
+  width: 100%;
+  max-width: 1000px;    /* keeps the layout constrained on large screens */
+  margin: 0 auto;       /* center horizontally */
+  border-radius: 25px;
+  padding: 20px;        /* uniform padding so content doesn't jump during zoom */
+  color: black;
+  gap: 24px;            /* use a smaller, consistent gap that wraps well */
+  box-sizing: border-box;
+}
+
+/* Ensure project cards don't use auto margins (which can shift centering) and are flexible */
+.card-projects {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: rgba(0, 39, 102, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 15px;
+  width: 300px;
+  max-height: 600px;
+  padding: 14px;
+  margin: 0;             /* prevent individual centering inside flex */
+  gap: 25px;
+  font-size: 25px;
+  color: aqua;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  flex: 0 1 300px;       /* allow cards to shrink and wrap responsively */
+}
+
+.image-projects {
+  border-radius: 15px;
+  margin: 5px;
+  max-width: 300px;
+  max-height: 300px;
+}
+
+.card-projects:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px white;
+  transition: 0.3s;
+}
+
+
+/* Advanced Testimonial Section Styles */
+.testimonial-title {
+  margin-top: 100px;
+  text-align: center;
+  font-size: 40px;
+}
+
+.testimonial-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: ghostwhite;
+  border-radius: 25px;
+  padding: 50px 50px;
+  max-width: 80%;
+  margin: auto;
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 24px 16px 16px 16px;
+  max-width: 280px;
+  /*320px*/
+  min-width: 220px;
+  /*260px*/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s cubic-bezier(.4, 0, .2, 1), box-shadow 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22);
+}
+
+.testimonial-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 18px;
+  border: 3px solid #0a7b83;
+}
+
+.testimonial-content {
+  text-align: center;
+}
+
+.testimonial-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #0a7b83;
+}
+
+.testimonial-role {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.testimonial-quote {
+  font-size: 1.05rem;
+  color: #222;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #141414;
+  border-top: 1px solid;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  margin-top: 50px;
+  width: auto;
+  color: #333;
+}
+
+.cta-footer-split {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 0px;
+  max-width: 900px;
+  margin: 40px auto 24px auto;
+  padding: 0;
+}
+
+.cta-privacy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 0.75;
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: #333 solid 2px;
+  padding: 0px 32px;
+
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  padding: 10px 20px;
+  background-color: ghostwhite;
+}
+
+.privacy-title {
+  font-size: 1.5rem;
+  color: #0a7b83;
+  margin-bottom: 16px;
+  font-weight: bold;
+  text-align: left;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.privacy-text {
+  font-size: 1.05rem;
+  color: #222;
+  line-height: 1.6;
+  text-align: left;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.cta-form-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: #333 solid 2px;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+  padding: 10px 20px;
+  background-color: ghostwhite;
+}
+
+.cta-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cta-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #0a7b83;
+  margin-bottom: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .cta-footer-split {
+    flex-direction: column;
+    gap: 24px;
+    max-width: 98vw;
+  }
+
+  .cta-privacy,
+  .cta-form-side {
+    padding: 32px 16px;
+  }
+}
+
+.cta-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0px 40px;
+  max-width: 480px;
+  margin: 0px auto;
+}
+
+.cta-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cta-field label {
+  font-size: 1rem;
+  color: #0a7b83;
+  font-weight: 500;
+}
+
+.cta-field input,
+.cta-field textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #b2e4e6;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.7);
+  color: #222;
+  resize: none;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.cta-field input:focus,
+.cta-field textarea:focus {
+  border-color: #0a7b83;
+}
+
+.cta-submit {
+  margin-top: 10px;
+  padding: 12px 32px;
+  background: #0a7b83;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.cta-submit:hover {
+  background: #099;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.footer-glow {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-shadow: 0 0 8px #0a7b83, 0 0 16px #63BCBF, 0 0 24px #2A7B9B;
+  animation: glowFlow 2.5s linear infinite;
+  letter-spacing: 1px;
+}
+
+@keyframes glowFlow {
+  0% {
+    text-shadow: 0 0 8px #0a7b83, 0 0 16px #63BCBF, 0 0 24px #2A7B9B;
+    color: #fff;
+  }
+
+  50% {
+    text-shadow: 0 0 16px #63BCBF, 0 0 32px #2A7B9B, 0 0 40px #0a7b83;
+    color: #63BCBF;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #0a7b83, 0 0 16px #63BCBF, 0 0 24px #2A7B9B;
+    color: #fff;
+  }
+}
+
+/* Responsive Styles */
+
+/* Mobile 767px below */
+@media only screen and (max-width: 768px) {
+  nav {
+    left: 10px;
+    right: 10px;
+    transform: none;
+    width: auto;
+    max-width: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+    z-index: 1200;
+  }
+
+  .nav-wrapper {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .navlink-wrapper {
+    display: none;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    left: 10px;
+  }
+
+  .skills {
+    margin: auto;
+    gap: 25px;
+    width: 100%;
+  }
+
+  .skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+    gap: 16px;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 12px;
+    box-sizing: border-box;
+    justify-items: center;
+    align-items: start;
+  }
+
+  .card-skills {
+    width: 100%;
+    max-width: 260px;
+    margin: 0 auto;
+    justify-self: center;
+    flex: none;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  .card-skills, .card-projects {
+    flex: none !important;
+  }
+
+  .projects-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    gap: 16px;
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  .card-projects {
+    width: 100%;
+    max-width: 300px;
+    flex: 0 1 100%;
+    margin: 0;
+    font-size: 16px;
+  }
+
+  .card-skills {
+    width: 100%;
+    max-width: 220px;
+    flex: 0 1 100%;
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .projects-container {
+    margin: auto;
+    gap: 25px;
+    width: 100%;
+  }
+
+  .card-projects {
+    width: 200px;
+    max-height: 400px;
+    margin-left: 0px;
+    margin-right: 0px;
+    font-size: 15px;
+  }
+  
+  .cta-form-side,
+  .cta-privacy {
+    border-radius: 25px;
+    padding: 5px 10px;
+  }
+
+  .testimonial-card {
+    max-width: 1140px;
+    min-width: 180px;
+    margin-bottom: 0px;
+  }
+
+  .testimonial-avatar {
+    margin-bottom: 0px;
+  }
+}
+
+/* Desktop: hamburger hidden */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+  color: lightskyblue;
+}
+
+/* hamburger bars */
+.nav-toggle .bar {
+  display: block;
+  width: 33px;
+  height: 33px;
+  border-radius: 2px;
+  background-color: rgb(176, 196, 208);
+  border-radius: 5px;
+  margin: 3px 0;
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+/* mobile menu (hidden by default) */
+.nav-menu-mobile {
+  display: none;
+}
+
+/* show mobile menu when nav has .nav-open */
+nav.nav-open .nav-menu-mobile {
+  display: flex;
+}
+
+/* Mobile 767px below */
+@media only screen and (max-width: 768px) {
+  /* ensure fixed nav fits viewport and looks centered */
+  nav {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    transform: none;
+    width: auto;
+    max-width: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+    z-index: 1200; /* make sure it stays above page content */
+    display: block;
+  }
+
+  /* nav internal layout: space between logo and toggle */
+  .nav-wrapper {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* hide desktop inline links on mobile */
+  .navlink-wrapper {
+    display: none;
+  }
+
+  /* show hamburger */
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  /* mobile panel styling (dropdown under nav) */
+  .nav-menu-mobile {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    top: calc(100% + 10px);
+    background: rgba(10, 10, 12, 0.9);
+    border-radius: 12px;
+    padding: 10px;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 1210;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.06);
+    align-items: stretch;
+  }
+
+  .nav-menu-mobile a,
+  .nav-menu-mobile button {
+    text-decoration: none;
+    color: lightskyblue;
+    background: transparent;
+    border: none;
+    padding: 10px 12px;
+    width: 100%;
+    text-align: left;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+  }
+
+  .nav-menu-mobile a:hover,
+  .nav-menu-mobile button:hover {
+    background: rgba(255,255,255,0.03);
+  }
+
+  /* keep nav contents readable when zooming */
+  .logo {
+    width: 40px;
+    height: 40px;
+    padding: 4px;
+    box-sizing: border-box;
+  }
+
+  .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* small layout fixes for main sections on mobile */
+  .skills-container,
+  .projects-container,
+  .testimonial-container {
+    padding-left: 12px;
+    padding-right: 12px;
+    gap: 16px;
+  }
+
+  .skills-container {
+      align-items: center;
+      margin: auto;
+  }
+  
+  .card-skills, .card-projects {
+    flex: 0 2 120px;
+  }
+
+}
+
+/* Tablet 991px - 768px (slightly larger mobile/tablet) */
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+  /* show compact nav but still inline links (no hamburger) */
+  nav {
+    width: 90%;
+    max-width: 1000px;
+    padding: 12px 16px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .nav-wrapper {
+    gap: 18px;
+    justify-content: center;
+  }
+
+  .navlink-wrapper {
+    gap: 12px;
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .logo-name {
+    font-size: 20px;
+  }
+
+  .nav-menu-mobile {
+    display: none !important;
+  }
+
+  .hero-image img {
+    width: 240px;
+  }
+
+  .card-skills, .card-projects {
+    flex: 0 1 240px;
+  }
+  
+  .cta-form-side,
+  .cta-privacy {
+    border-radius: 25px;
+    padding: 5px 10px;
+  }
+
+  .skills-container,
+  .projects-container,
+  .testimonial-container {
+    padding-left: 12px;
+    padding-right: 12px;
+    gap: 16px;
+  }
+}
